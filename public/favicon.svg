@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="2"/>
+      </feComponentTransfer>
+      <feMerge> 
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="circleClip">
+      <circle cx="64" cy="64" r="46" />
+    </clipPath>
+  </defs>
+  
+  <!-- Glowing halo -->
+  <circle cx="64" cy="64" r="48" fill="#8b5cf6" filter="url(#glow)" opacity="0.8" />
+  
+  <!-- Image clipped to a circle -->
+  <image href="profile_photo.jpg" x="0" y="0" height="128" width="128" clip-path="url(#circleClip)" preserveAspectRatio="xMidYMid slice" />
+  
+  <!-- Border -->
+  <circle cx="64" cy="64" r="46" fill="none" stroke="#6366f1" stroke-width="4" />
+</svg>

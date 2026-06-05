@@ -1,0 +1,100 @@
+.resume-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.resume-card {
+  max-width: 700px;
+  width: 100%;
+  padding: 4rem 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.resume-icon-wrapper {
+  width: 120px;
+  height: 120px;
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+.resume-title {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.resume-desc {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 3rem;
+  max-width: 500px;
+}
+
+.resume-actions {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.resume-actions a {
+  text-decoration: none;
+}
+
+.resume-highlights {
+  width: 100%;
+  text-align: left;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid var(--border-glass);
+}
+
+.resume-highlights h4 {
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.resume-highlights ul {
+  list-style-position: inside;
+  color: var(--text-secondary);
+}
+
+.resume-highlights li {
+  margin-bottom: 0.8rem;
+  padding-left: 0.5rem;
+}
+
+@media screen and (max-width: 768px) {
+  .resume-card {
+    padding: 3rem 2rem;
+  }
+  
+  .resume-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .resume-actions .btn-primary,
+  .resume-actions .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
